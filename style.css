@@ -390,3 +390,79 @@ body.is-dark .nav__pills a:hover { background: var(--rose); color: var(--ink); b
   .reveal-up { opacity: 1; transform: none; filter: none; transition: none; }
   .contact__mesh { animation: none; }
 }
+
+/* ---------- TSIS additions: language switcher, skip link, new sections ---------- */
+.skip {
+  position: fixed; top: 12px; left: 16px; z-index: 200;
+  transform: translateY(-200%);
+  padding: 10px 16px; border-radius: 999px;
+  background: var(--rose); color: var(--ink); font-weight: 600; font-size: 14px;
+  transition: transform .2s;
+}
+.skip:focus { transform: none; }
+:focus-visible { outline: 2px solid var(--butter); outline-offset: 3px; border-radius: 8px; }
+
+.lang { display: flex; gap: 4px; }
+.lang__btn {
+  font: inherit; font-size: 11px; font-weight: 700; letter-spacing: .06em;
+  color: inherit; background: transparent;
+  border: 1px solid currentColor; border-radius: 999px;
+  padding: 7px 10px; min-width: 40px; min-height: 32px;
+  opacity: .7; cursor: pointer;
+  transition: background .25s, color .25s, opacity .25s;
+}
+.lang__btn:hover { opacity: 1; }
+.lang__btn.is-active { background: var(--ink); color: var(--cream); border-color: var(--ink); opacity: 1; }
+body.is-dark .lang__btn.is-active { background: var(--rose); color: var(--ink); border-color: var(--rose); }
+@media (pointer: fine) { .lang__btn { cursor: none; } }
+
+@media (max-width: 720px) {
+  .nav { flex-wrap: wrap; row-gap: 10px; padding-top: 12px; padding-bottom: 12px; }
+  .nav__pills { order: 3; width: 100%; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .nav__pills::-webkit-scrollbar { display: none; }
+  .nav__pills a { white-space: nowrap; }
+}
+
+.hero__title .line { max-width: 100%; }
+@media (max-width: 720px) { .hero__title { font-size: clamp(38px, 11vw, 120px); } }
+
+.about { display: grid; grid-template-columns: minmax(160px, 260px) minmax(0, 1fr); gap: clamp(20px, 4vw, 48px); align-items: center; margin-top: 24px; }
+.about .about__text { margin-top: 0; }
+.about__photo { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 22px; border: 1px solid var(--line); }
+@media (max-width: 720px) { .about { grid-template-columns: 1fr; } .about__photo { max-width: 220px; } }
+
+.section__head--sub { margin: 64px 0 20px; }
+.courses { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.course { padding: 20px; display: flex; flex-direction: column; gap: 8px; }
+.course h3 { font-size: 17px; font-weight: 600; letter-spacing: -0.015em; line-height: 1.25; }
+.course p { color: var(--muted); font-size: 14px; line-height: 1.5; }
+@media (max-width: 1000px) { .courses { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .courses { grid-template-columns: 1fr; } }
+
+.cards3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 900px) { .cards3 { grid-template-columns: 1fr; } }
+.card { padding: 24px; display: flex; flex-direction: column; gap: 16px; }
+.card__text { font-size: clamp(17px, 1.6vw, 21px); line-height: 1.45; color: #E7DAD5; }
+.card__text em { color: var(--rose); }
+.list { display: flex; flex-direction: column; gap: 12px; color: #CFC3C2; font-size: 15px; line-height: 1.5; }
+.list b { color: var(--text); font-weight: 600; }
+
+.form { width: min(560px, 100%); padding: 24px; display: flex; flex-direction: column; gap: 16px; text-align: left; }
+.form__row { display: flex; flex-direction: column; gap: 6px; }
+.form label { font-size: 13px; font-weight: 600; color: var(--text); }
+.form input, .form textarea {
+  font: inherit; font-size: 16px; color: var(--text);
+  background: rgba(0,0,0,.25); border: 1px solid var(--line); border-radius: 12px;
+  padding: 12px 14px; width: 100%; resize: vertical;
+}
+.form input:focus, .form textarea:focus { border-color: var(--rose); outline: none; }
+.form [aria-invalid="true"] { border-color: #FF8A8A; }
+.form__err { color: #FFB4B4; font-size: 13px; min-height: 1em; }
+.form .btn { align-self: flex-start; border: 0; cursor: pointer; }
+@media (pointer: fine) { .form .btn, .form input, .form textarea { cursor: none; } }
+.form__note { color: var(--muted); font-size: 13px; line-height: 1.45; }
+
+.privacy { width: min(760px, 100%); padding: 22px 24px; text-align: left; display: flex; flex-direction: column; gap: 10px; }
+.privacy p { color: #CFC3C2; font-size: 14px; line-height: 1.55; }
+
+.noscript { position: fixed; bottom: 0; left: 0; right: 0; z-index: 300; padding: 10px; text-align: center; background: var(--butter); color: var(--ink); font-size: 14px; }

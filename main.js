@@ -40,6 +40,85 @@
   addEventListener("resize", onScroll);
   onScroll();
 
+
+  /* ---------- languages (KK / RU / EN) ---------- */
+  const LANGS = ["kk", "ru", "en"];
+  const dict = window.I18N || {};
+  const store = {
+    get() { try { return localStorage.getItem("lang"); } catch (e) { return null; } },
+    set(v) { try { localStorage.setItem("lang", v); } catch (e) { /* storage blocked: ignore */ } }
+  };
+  function pickLang() {
+    const q = new URLSearchParams(location.search).get("lang");
+    if (LANGS.includes(q)) return q;
+    const saved = store.get();
+    if (LANGS.includes(saved)) return saved;
+    const nav = (navigator.language || "en").slice(0, 2).toLowerCase();
+    return nav === "kk" ? "kk" : nav === "ru" ? "ru" : "en";
+  }
+  let lang = "en";
+  const t = (key) => (dict[lang] && dict[lang][key]) || (dict.en && dict.en[key]) || "";
+  function applyLang(next) {
+    lang = LANGS.includes(next) ? next : "en";
+    document.documentElement.lang = lang;
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const v = t(el.dataset.i18n);
+      if (!v) return;
+      if (el.tagName === "TITLE") document.title = v.replace(/<[^>]+>/g, "");
+      else el.innerHTML = v;
+    });
+    document.querySelectorAll("[data-i18n-attr]").forEach((el) => {
+      el.dataset.i18nAttr.split(";").forEach((pair) => {
+        const [attr, key] = pair.split(":");
+        const v = t(key);
+        if (attr && v) el.setAttribute(attr.trim(), v);
+      });
+    });
+    document.querySelectorAll(".lang__btn").forEach((b) => {
+      const on = b.dataset.lang === lang;
+      b.classList.toggle("is-active", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    document.querySelectorAll(".form__err").forEach((e) => { if (e.textContent) e.textContent = t(e.dataset.key); });
+    store.set(lang);
+    const url = new URL(location.href);
+    url.searchParams.set("lang", lang);
+    history.replaceState(null, "", url);
+  }
+  document.querySelectorAll(".lang__btn").forEach((b) => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+  applyLang(pickLang());
+
+  /* ---------- contact form (client-side only, opens mail app) ---------- */
+  const form = document.getElementById("contact-form");
+  if (form) {
+    const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    const rules = [
+      { el: form.elements.name, err: "e-name", key: "form.err.name", ok: (v) => v.trim().length >= 2 },
+      { el: form.elements.email, err: "e-email", key: "form.err.email", ok: (v) => EMAIL_RE.test(v.trim()) },
+      { el: form.elements.message, err: "e-msg", key: "form.err.msg", ok: (v) => v.trim().length >= 10 }
+    ];
+    const check = (r) => {
+      const good = r.ok(r.el.value);
+      const box = document.getElementById(r.err);
+      box.dataset.key = r.key;
+      box.textContent = good ? "" : t(r.key);
+      r.el.setAttribute("aria-invalid", good ? "false" : "true");
+      return good;
+    };
+    rules.forEach((r) => r.el.addEventListener("blur", () => check(r)));
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const results = rules.map(check);
+      if (results.includes(false)) {
+        rules[results.indexOf(false)].el.focus();
+        return;
+      }
+      const body = `${form.elements.message.value.trim()}\n\n— ${form.elements.name.value.trim()} (${form.elements.email.value.trim()})`;
+      document.getElementById("form-status").textContent = t("form.ok");
+      location.href = "mailto:a.bazhikey@gmail.com?subject=" + encodeURIComponent(t("form.subject")) + "&body=" + encodeURIComponent(body);
+    });
+  }
+
   const io = new IntersectionObserver((entries) => {
     entries.forEach((en) => {
       if (en.isIntersecting) {
