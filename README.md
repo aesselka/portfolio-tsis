@@ -43,3 +43,4 @@ No home address, phone number, grades or documents are published.
 
 ## License
 Code: MIT © 2026 Assel Bazhikey. Photos and texts: © Assel Bazhikey, all rights reserved.
+# portfolio-tsis
