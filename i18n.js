@@ -6,6 +6,7 @@ window.I18N = {
     "meta.title": "Assel Bazhikey — Software Developer",
     "meta.description": "Assel Bazhikey — Information Systems student at KBTU and software developer from Almaty.",
     "nav.skip": "Skip to content",
+    "nav.home": "Assel Bazhikey — home",
     "nav.aria": "Main",
     "nav.lang": "Language",
     "nav.about": "About",
@@ -26,7 +27,7 @@ window.I18N = {
     "reveal.hint": "hi, nice to meet you <span>✦</span>",
     "reveal.meta": "KBTU · Information Systems",
     "band.eyebrow": "About me",
-    "band.title": "I own features<br />end to <em>end.</em>",
+    "band.title": "I own features <br />end to <em>end.</em>",
     "band.sub": "Data model, API, tests, docs and code review — and the small details people feel.",
     "band.cta": "See my work ↓",
 
@@ -128,7 +129,7 @@ window.I18N = {
     "plans.career.d": "I'd like to try both large companies and startups, growing towards <em>data engineering</em>, databases and data analytics — or bioinformatics.",
 
     "contact.eyebrow": "08 · Contact",
-    "contact.title": "Let's build<br />something <em>lovely.</em>",
+    "contact.title": "Let's build <br />something <em>lovely.</em>",
     "form.name": "Your name",
     "form.email": "Your email",
     "form.message": "Message",
@@ -140,7 +141,7 @@ window.I18N = {
     "form.ok": "Opening your email app…",
     "form.subject": "Message from your portfolio website",
     "privacy.t": "Privacy statement",
-    "privacy.d": "This website has no accounts, cookies, analytics or database. The contact form only opens your own email app — nothing you type is sent to or saved on this server. Your language choice is kept in your browser's local storage. I publish only information I chose to share: no home address, phone number, grades or documents.",
+    "privacy.d": "This website has no accounts, cookies, analytics or database. The contact form only opens your own email app — nothing you type is sent to or saved on this server. Your language choice is kept in your browser's local storage. Fonts are loaded from Google Fonts, so Google receives your IP address when the page opens. I publish only information I chose to share: no home address, phone number, grades or documents.",
     "footer.top": "Back to top ↑"
   },
 
@@ -148,6 +149,7 @@ window.I18N = {
     "meta.title": "Асель Бажикей — разработчик",
     "meta.description": "Асель Бажикей — студентка КБТУ по специальности «Информационные системы», разработчик из Алматы.",
     "nav.skip": "Перейти к содержанию",
+    "nav.home": "Асель Бажикей — на главную",
     "nav.aria": "Основное меню",
     "nav.lang": "Язык",
     "nav.about": "Обо мне",
@@ -168,7 +170,7 @@ window.I18N = {
     "reveal.hint": "привет, рада знакомству <span>✦</span>",
     "reveal.meta": "КБТУ · Информационные системы",
     "band.eyebrow": "Обо мне",
-    "band.title": "Веду фичи<br />от начала <em>до конца.</em>",
+    "band.title": "Веду фичи <br />от начала <em>до конца.</em>",
     "band.sub": "Модель данных, API, тесты, документация и код-ревью — и мелкие детали, которые чувствуют люди.",
     "band.cta": "Смотреть проекты ↓",
 
@@ -270,7 +272,7 @@ window.I18N = {
     "plans.career.d": "Хочу поработать и в крупных компаниях, и в стартапах, развиваясь в сторону <em>дата-инжиниринга</em>, баз данных и аналитики данных — или биоинформатики.",
 
     "contact.eyebrow": "08 · Контакты",
-    "contact.title": "Давай создадим<br />что-то <em>классное.</em>",
+    "contact.title": "Давай создадим <br />что-то <em>классное.</em>",
     "form.name": "Ваше имя",
     "form.email": "Ваш email",
     "form.message": "Сообщение",
@@ -282,7 +284,7 @@ window.I18N = {
     "form.ok": "Открываю почтовое приложение…",
     "form.subject": "Сообщение с сайта-портфолио",
     "privacy.t": "Политика конфиденциальности",
-    "privacy.d": "На этом сайте нет аккаунтов, cookie, аналитики и базы данных. Форма только открывает ваше почтовое приложение — введённые данные не отправляются на сервер и не сохраняются. Выбранный язык хранится в локальном хранилище вашего браузера. Я публикую только то, чем решила поделиться: без домашнего адреса, телефона, оценок и документов.",
+    "privacy.d": "На этом сайте нет аккаунтов, cookie, аналитики и базы данных. Форма только открывает ваше почтовое приложение — введённые данные не отправляются на сервер и не сохраняются. Выбранный язык хранится в локальном хранилище вашего браузера. Шрифты загружаются с Google Fonts, поэтому при открытии страницы Google получает ваш IP-адрес. Я публикую только то, чем решила поделиться: без домашнего адреса, телефона, оценок и документов.",
     "footer.top": "Наверх ↑"
   },
 
@@ -290,6 +292,7 @@ window.I18N = {
     "meta.title": "Әсел Бәжікей — бағдарламалық жасақтама әзірлеушісі",
     "meta.description": "Әсел Бәжікей — ҚБТУ-дың «Ақпараттық жүйелер» мамандығының студенті, Алматыдан шыққан әзірлеуші.",
     "nav.skip": "Мазмұнға өту",
+    "nav.home": "Әсел Бәжікей — басты бетке",
     "nav.aria": "Негізгі мәзір",
     "nav.lang": "Тіл",
     "nav.about": "Мен туралы",
@@ -310,7 +313,7 @@ window.I18N = {
     "reveal.hint": "сәлем, танысқаныма қуаныштымын <span>✦</span>",
     "reveal.meta": "ҚБТУ · Ақпараттық жүйелер",
     "band.eyebrow": "Мен туралы",
-    "band.title": "Функцияны басынан<br /><em>аяғына дейін</em> жасаймын.",
+    "band.title": "Функцияны басынан <br /><em>аяғына дейін</em> жасаймын.",
     "band.sub": "Деректер моделі, API, тесттер, құжаттама және код-ревью — және адамдар сезетін ұсақ детальдар.",
     "band.cta": "Жобаларымды көру ↓",
 
@@ -412,7 +415,7 @@ window.I18N = {
     "plans.career.d": "Ірі компанияларда да, стартаптарда да жұмыс істеп көргім келеді: <em>дата-инжиниринг</em>, дерекқорлар және деректер аналитикасы — немесе биоинформатика бағытында дамығым келеді.",
 
     "contact.eyebrow": "08 · Байланыс",
-    "contact.title": "Бірге керемет<br />нәрсе <em>жасайық.</em>",
+    "contact.title": "Бірге керемет <br />нәрсе <em>жасайық.</em>",
     "form.name": "Атыңыз",
     "form.email": "Email-іңіз",
     "form.message": "Хабарлама",
@@ -424,7 +427,7 @@ window.I18N = {
     "form.ok": "Пошта қолданбасы ашылуда…",
     "form.subject": "Портфолио сайтынан хабарлама",
     "privacy.t": "Құпиялылық туралы мәлімдеме",
-    "privacy.d": "Бұл сайтта аккаунттар, cookie, аналитика және дерекқор жоқ. Форма тек сіздің пошта қолданбаңызды ашады — енгізген деректеріңіз серверге жіберілмейді және сақталмайды. Таңдалған тіл браузеріңіздің жергілікті жадында сақталады. Мен тек өзім бөлісуді шешкен ақпаратты жариялаймын: үй мекенжайы, телефон нөмірі, бағалар мен құжаттар жоқ.",
+    "privacy.d": "Бұл сайтта аккаунттар, cookie, аналитика және дерекқор жоқ. Форма тек сіздің пошта қолданбаңызды ашады — енгізген деректеріңіз серверге жіберілмейді және сақталмайды. Таңдалған тіл браузеріңіздің жергілікті жадында сақталады. Қаріптер Google Fonts-тан жүктеледі, сондықтан бет ашылғанда Google сіздің IP-мекенжайыңызды алады. Мен тек өзім бөлісуді шешкен ақпаратты жариялаймын: үй мекенжайы, телефон нөмірі, бағалар мен құжаттар жоқ.",
     "footer.top": "Жоғарыға ↑"
   }
 };

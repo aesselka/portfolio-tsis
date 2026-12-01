@@ -2,13 +2,13 @@
 
 ## Sitemap
 ```mermaid
-flowchart TD
-  H[index.html ?lang=kk|ru|en] --> A[01 About + photo]
+flowchart LR
+  H["index.html ?lang=kk, ru, en"] --> A[01 About + photo]
   H --> W[02 Selected work]
   H --> X[03 Experience]
   H --> E[04 Education + completed subjects]
   H --> T[05 Toolkit]
-  H --> L[06 Beyond code: hobbies, extracurricular, achievements]
+  H --> L["06 Beyond code: hobbies, extracurricular, achievements"]
   H --> P[07 Future plans]
   H --> C[08 Contact form + links + privacy statement]
 ```
